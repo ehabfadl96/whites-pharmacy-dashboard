@@ -1,6 +1,6 @@
 # Whites Pharmacy Dashboard — GitHub Pages
 
-This package contains the V6.13.11 dashboard as `index.html` for GitHub Pages publishing.
+This package contains the V6.13.12 dashboard as `index.html` for GitHub Pages publishing.
 
 ## Publish
 1. Create a new GitHub repository named `whites-pharmacy-dashboard`.
